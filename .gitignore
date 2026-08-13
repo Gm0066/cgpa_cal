@@ -15,3 +15,8 @@ Thumbs.db
 
 # Personal data - real grades stay local 
 data/my_grades_2026.xlsx
+
+# Python build / packaging artifacts
+*.egg-info/
+build/
+dist/

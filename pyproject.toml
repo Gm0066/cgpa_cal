@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cgpa"
+version = "0.1.0"
+description = "A CGPA calculator on Carleton's 12-point scale"
+requires-python = ">=3.9"
+dependencies = [
+    "openpyxl>=3.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
